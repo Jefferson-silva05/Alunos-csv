@@ -40,13 +40,13 @@ sistema-alunos/
 1. Clone o repositório:
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone https://github.com/Jefferson-silva05/Alunos-csv
 ```
 
 2. Acesse a pasta do projeto:
 
 ```bash
-cd sistema-alunos
+cd Alunos-csv
 ```
 
 3. Execute o arquivo principal:
