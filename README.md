@@ -35,7 +35,10 @@ sistema-alunos/
 
 ## Como executar
 
-**Requisito:** Python instalado no computador.
+### Requisitos
+
+- Python 3.10 ou superior.
+- Não é necessário instalar bibliotecas externas, pois o projeto utiliza apenas módulos nativos do Python.
 
 1. Clone o repositório:
 
