@@ -43,7 +43,7 @@ Aluinos-csv/
 1. Clone o repositório:
 
 ```bash
-git clone https://github.com/Jefferson-silva05/Alunos-csv
+git clone https://github.com/Jefferson-silva05/Alunos-csv.git
 ```
 
 2. Acesse a pasta do projeto:
