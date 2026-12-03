@@ -20,7 +20,7 @@ Projeto desenvolvido em Python para cadastrar e gerenciar alunos e suas notas es
 ## Estrutura do projeto
 
 ```text
-sistema-alunos/
+Aluinos-csv/
 ├── main.py
 ├── modulo.py
 ├── arquivo.py
